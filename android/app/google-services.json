@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "692984837804",
+    "project_id": "sqlitelocalstorage",
+    "storage_bucket": "sqlitelocalstorage.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692984837804:android:b386054e4f6b467ef91109",
+        "android_client_info": {
+          "package_name": "com.example.sqlitelocalstorage"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "692984837804-45gco1ijn4e38mt1qppo7v5g1pk7n5m4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sqlitelocalstorage",
+            "certificate_hash": "73bf7a3ad9bdb01124be9621e02710c185adc46e"
+          }
+        },
+        {
+          "client_id": "692984837804-577dm0uf4gtf130d6b29s13o5hg4qiq4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUYVJn9dBI6K31-FgV8d4rAsUOKI6Uv5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "692984837804-577dm0uf4gtf130d6b29s13o5hg4qiq4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
